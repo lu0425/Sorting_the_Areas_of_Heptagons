@@ -1,4 +1,4 @@
-# Heptagons Area Sorting
+# Heptagons Area Sorting System
 
 ## Table of Contents
 - [Overview](#overview)
