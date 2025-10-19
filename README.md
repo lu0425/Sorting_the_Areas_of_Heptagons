@@ -1,4 +1,4 @@
-# Sorting the Areas of Heptagons
+# Heptagons Area Sorting
 
 ## Table of Contents
 - [Overview](#overview)
