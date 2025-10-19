@@ -13,7 +13,7 @@
 ## Overview
 
 This project designs a system to calculate and sort the areas of five heptagons, implemented in Verilog.The system receives the coordinates of five heptagons. We sort the coordinates using the cross product to facilitate subsequent processing. Then, we use the Shoelace formula and bubble sorting to calculate the area of each heptagon and sort them by area. Finally, we get the output of area and the corresponding index of each heptagon.
-<img src="media/image3.png" alt="heptagon" width="800"/>
+<img src="media/image3.png" alt="heptagon" width="550"/>
 &nbsp;
 
 ## Implementation Status
