@@ -21,7 +21,7 @@ This project designs a system to calculate and sort the areas of five heptagons,
 
 ## Implementation Status
 
-RTL code completed.
+The project has completed the RTL code.
 
 &nbsp;
 
